@@ -30,3 +30,21 @@ public static String repeatStrV1(final int repeat, final String string) {
 ```
 
 [Alternate Solution](Alternative-Solutions#repeat-a-string)
+
+# Remove First and Last Character
+
+Given a string, remove the first and last characters.
+
+```Java
+public static String remove(String str) {
+    char[] strArr = str.toCharArray();
+    char[] arr = new char[str.length() - 2];
+
+    for (int i = 0; i < str.length() - 2; i++) {
+        arr[i] = strArr[i+1];
+    }
+    return new String(arr);
+}
+```
+
+[Alternate Solution](Alternative-Solutions#remove-first-and-last-character)
