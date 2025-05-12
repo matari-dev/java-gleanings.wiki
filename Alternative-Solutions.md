@@ -21,3 +21,15 @@ class Solution {
 ```
 
 [Return](Strings#repeat-a-string)
+
+# Return First and Last Character
+
+```Java
+public class RemoveChars {
+    public static String remove(String str) {
+        return str.substring(1, str.length() - 1);
+    }
+}
+```
+
+[Return](Strings#remove-first-and-last-character)
