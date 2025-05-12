@@ -2,8 +2,6 @@
 
 Given a string reverse the characters in it.
 
-## What I did
-
 ```Java
     private static String solution(String str) {
         int pos = str.length() - 1;  // start at last position in array
@@ -20,8 +18,6 @@ Given a string reverse the characters in it.
 # Repeat a String
 
 Given a non-negative integer, `n` and a string `s`, repeat the string `n` number of times.
-
-## What I did
 
 ```Java
 public static String repeatStrV1(final int repeat, final String string) {
