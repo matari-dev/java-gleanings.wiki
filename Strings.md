@@ -15,6 +15,8 @@ Given a string reverse the characters in it.
     }
 ```
 
+[Alternate Solution](Alternative-Solutions#reverse-a-string)
+
 # Repeat a String
 
 Given a non-negative integer, `n` and a string `s`, repeat the string `n` number of times.
@@ -27,4 +29,4 @@ public static String repeatStrV1(final int repeat, final String string) {
 }
 ```
 
-[Alternate Solution](Alternative-Solutions#reverse-a-string)
+[Alternate Solution](Alternative-Solutions#repeat-a-string)
