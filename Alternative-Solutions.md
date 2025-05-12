@@ -9,3 +9,15 @@ public static String solution(String str) {
 ```
 
 [Return](Strings#reverse-a-string)
+
+## Repeat a String
+
+```Java
+class Solution {
+  static String repeatStr(int repeat, String string) {
+    return string.repeat(repeat);
+  }
+}
+```
+
+[Return](Strings#repeat-a-string)
