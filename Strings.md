@@ -16,3 +16,5 @@ Given a string reverse the characters in it.
         return new String(newArr);
     }
 ```
+
+[Alternate Solution](Alternative-Solutions#reverse-a-string)
