@@ -22,7 +22,7 @@ class Solution {
 
 [Return](Strings#repeat-a-string)
 
-# Return First and Last Character
+## Return First and Last Character
 
 ```Java
 public class RemoveChars {
