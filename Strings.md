@@ -17,4 +17,18 @@ Given a string reverse the characters in it.
     }
 ```
 
+# Repeat a String
+
+Given a non-negative integer, `n` and a string `s`, repeat the string `n` number of times.
+
+## What I did
+
+```Java
+public static String repeatStrV1(final int repeat, final String string) {
+    String[] arr = new String[repeat];
+    Arrays.fill(arr, string);
+    return String.join("", arr);
+}
+```
+
 [Alternate Solution](Alternative-Solutions#reverse-a-string)
