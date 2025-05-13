@@ -1,3 +1,19 @@
+# Arrays
+
+## Find Smallest Integer
+
+```Java
+import java.util.Arrays;
+public class SmallestIntegerFinder {
+    public static int findSmallestInt(int[] args) {
+        Arrays.sort(args);
+        return args[0];
+    }
+}
+```
+
+[Return](Arrays#find-smallest-integer)
+
 # Strings
 
 ## Reverse a String
