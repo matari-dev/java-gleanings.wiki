@@ -2,8 +2,8 @@
 
 ## Count Sheep
 
-I really like the use of `Boolean.TRUE`
-I'll have to read up on it ► [Difference Between Boolean.TRUE and true in Java](https://www.baeldung.com/java-boolean-true-primitive-vs-constant)
+I really like the use of `Boolean.TRUE`  
+I'll have to read up on it ► [Difference Between Boolean.TRUE and true in Java](https://www.baeldung.com/java-boolean-true-primitive-vs-constant)  
 
 ```Java
 public int countSheeps(Boolean[] arrayOfSheeps) {
