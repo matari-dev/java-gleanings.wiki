@@ -1,3 +1,32 @@
+# Remove String Spaces
+
+Remove spaces from a given string and return the new string.
+
+Initially I solved it like so:
+```java
+    public static String noSpaceV1(final String x) {
+        String[] arr = x.split(" ");
+        return String.join("", arr);
+    }
+```
+
+But then I wanted to solve it without using `split()`:
+```java
+public static String noSpace(final String x) {
+  StringBuilder sb = new StringBuilder();
+  for (char c : x.toCharArray()) {
+     if ( c == ' ') continue;
+     sb.append(c);
+  }
+  return sb.toString();
+}
+```
+
+But of course, as per previous attempts, someone else solved it as a one-liner 😅
+
+[Alternate Solution](Alternative-Solutions#remove-string-spaces)
+
+
 # Reverse a String
 
 Given a string reverse the characters in it.
