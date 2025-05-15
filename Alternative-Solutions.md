@@ -38,6 +38,15 @@ public class SmallestIntegerFinder {
 
 # Strings
 
+## Remove String Spaces
+
+```Java
+static String noSpace(final String x) {
+  return x.replace(" ", "");
+}
+```
+[Return](Strings#remove-string-spaces)
+
 ## Reverse a String
 
 ```Java
