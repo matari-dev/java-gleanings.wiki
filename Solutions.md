@@ -26,12 +26,23 @@ public int countSheeps(Boolean[] arrayOfSheeps) {
 
 ```Java
 public static int[] digitize(long n) {
+    // convert long int to string
     String str = Long.toString(n);
+
     int numOfDigits = str.length();
+
+    // set (pos)ition to last index in array
     int pos = numOfDigits - 1;
+
     int[] newArr = new int[numOfDigits];
+
+    // iterate through chars from beginning of stringified long int
     for (int i = 0; i < numOfDigits; i++) {
+        // place first char from long int in
+        // last index of newArr
         newArr[pos] = str.charAt(i) - '0';
+
+        // move position backwards one
         pos -= 1;
     }
     return newArr;
