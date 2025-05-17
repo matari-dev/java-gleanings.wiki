@@ -6,6 +6,7 @@ Given non-negative number (*long int*), return array of the number's digits in r
 There's no alternate solution so I just posted mine to the `Solutions` page.  
 [Solution](Solutions#convert-number-to-reversed-array-of-digits)
 
+<hr>
 
 # Find Smallest Integer
 
