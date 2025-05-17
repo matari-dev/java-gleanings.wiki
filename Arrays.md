@@ -1,3 +1,13 @@
+# Convert number to reversed array of digits
+
+Given non-negative number (*long int*), return array of the number's digits in reverse order  
+[Original Kata](https://www.codewars.com/kata/5583090cbe83f4fd8c000051)  
+
+[Solution]()
+
+
+
+
 # Find Smallest Integer
 
 Return the smallest integer in a given array
