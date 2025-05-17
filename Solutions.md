@@ -22,6 +22,26 @@ public int countSheeps(Boolean[] arrayOfSheeps) {
 
 # Arrays
 
+## Convert number to reversed array of digits
+
+### Mine
+
+```Java
+public static int[] digitize(long n) {
+    String str = Long.toString(n);
+    int numOfDigits = str.length();
+    int pos = numOfDigits - 1;
+    int[] newArr = new int[numOfDigits];
+    for (int i = 0; i < numOfDigits; i++) {
+        newArr[pos] = str.charAt(i) - '0';
+        pos -= 1;
+    }
+    return newArr;
+}
+```
+
+
+
 ## Find Smallest Integer
 
 ```Java
