@@ -24,8 +24,6 @@ public int countSheeps(Boolean[] arrayOfSheeps) {
 
 ## Convert number to reversed array of digits
 
-### Mine
-
 ```Java
 public static int[] digitize(long n) {
     String str = Long.toString(n);
